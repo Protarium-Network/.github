@@ -18,7 +18,7 @@ Protarium Network is a community-run server project dedicated to **recreating th
 
 When the official servers shut down, many online games were left unplayable. Pretendo Network does amazing work reviving a large part of the Nintendo Wii U & Nintendo 3DS catalog, but some titles still fall through the cracks. That's where we come in: we aim to fill the gaps and give those games their online multiplayer back.
 
-## 🎮 Games We're Working On
+## 🎮 Games currently available
 
 - 🔫 **Call of Duty: Black Ops II**
 - 👻 **Call of Duty: Ghosts**
