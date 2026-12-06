@@ -34,4 +34,4 @@ We ask that you follow standard responsible disclosure practices:
 
 ## Scope
 
-This policy covers all repositories under the **Protarium Network** GitHub organization and all official services running on `protarium.network` and its subdomains.
+This policy covers all repositories under the **Protarium Network** GitHub organization and all official services running on `protarium.online` and its subdomains.
