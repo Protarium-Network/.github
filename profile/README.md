@@ -24,6 +24,7 @@ When the official servers shut down, many online games were left unplayable. Pre
 - 👻 **Call of Duty: Ghosts**
 - 🏎️ **Need for Speed: Most Wanted U**
 - ⚔️ **Lost Reavers**
+- 🕺  **Just Dance**
 - ➕ **...and more to come!**
 
 > Our game list will keep growing as the project evolves. Have a game in mind? Let us know on our Discord!
