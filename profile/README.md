@@ -5,8 +5,8 @@
 **Bringing back online play for Nintendo Wii U & Nintendo 3DS games that will never be supported on other platforms.**
 
 [![Website](https://img.shields.io/badge/Website-Visit-blue?style=for-the-badge)](https://protarium.online)
-[![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/protariumnetwork)
-[![Twitter/X](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Protarium-Network)
+[![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/protarium-network-1531796690670190652)
+[![Twitter/X](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/ProtariumNet)
 
 </div>
 
