@@ -6,8 +6,8 @@
 
 [![Website](https://img.shields.io/badge/Website-Visit-red?style=for-the-badge)](https://protarium.online)
 [![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/protarium-network-1531796690670190652)
-[![Twitter/X](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/ProtariumNet)
-[![TikTok](https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@protarium.network)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ProtariumNet)
+[![TikTok](https://img.shields.io/badge/TikTok-Follow-FE2C55?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@protarium.network)
 
 </div>
 
@@ -22,13 +22,13 @@ When the official servers shut down, many online games were left unplayable. Pre
 ## 🎮 Games currently available
 
 - 🔫 **Call of Duty: Black Ops II**
-- 👻 **Call of Duty: Ghosts**
+- 💀 **Call of Duty: Ghosts**
 - 🏎️ **Need for Speed: Most Wanted U**
 - ⚔️ **Lost Reavers**
-- 🕺  **Just Dance**
+- 🕺 **Just Dance**
 - ➕ **...and more to come!**
 
-> Our game list will keep growing as the project evolves. Have a game in mind? Let us know on our Discord!
+> Our game list will keep growing as the project evolves. Have a game in mind? Let us know on our [Discord](https://discord.gg/protarium-network-1531796690670190652)!
 
 ## 🔧 Our Goals
 
